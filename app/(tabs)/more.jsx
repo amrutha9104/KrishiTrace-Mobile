@@ -87,6 +87,7 @@ export default function MoreScreen() {
     { icon: '📡', title: copy.features[3][0], subtitle: copy.features[3][1], color: Colors.primary, route: '/(tabs)/iot' },
     { icon: '📊', title: copy.features[4][0], subtitle: copy.features[4][1], color: '#9d7bd8', route: '/(tabs)/reports' },
     { icon: '🗺️', title: copy.features[5][0], subtitle: copy.features[5][1], color: '#f97316', route: '/(tabs)/gis' },
+    { icon: '📱', title: 'QR Generator', subtitle: 'Generate sample QR codes for traceability demo', color: '#ec4899', route: '/(tabs)/qrGenerator' },
   ];
 
   return (
